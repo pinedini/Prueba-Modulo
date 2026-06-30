@@ -1,0 +1,1 @@
+En este repositorio, se muestra y adjunta la base de datos individual y en pareja hecha en clase, la cual es sobre la biblioteca virtual miguel de cervantes, la cual tiene las tablas de libros, usuarios y prestamos. También la BD de prueba en SQL Lite.
